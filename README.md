@@ -5,7 +5,7 @@ A semantic product search engine using **local embeddings** (bge-small-en-v1.5) 
 ## Quick Start
 
 ```bash
-git clone https://github.com/sarwanazhar/trying-vector-db.git && cd trying-vector-db && docker compose up -d && pnpm install && pnpm dev
+git clone https://github.com/sarwanazhar/trying-vector-db.git && cd trying-vector-db && docker-compose up -d && pnpm install && pnpm dev
 ```
 
 This single command will clone, start Qdrant, install deps, and launch the server at `http://localhost:3000`.
